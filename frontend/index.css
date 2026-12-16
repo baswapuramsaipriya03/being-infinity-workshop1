@@ -1,6 +1,5 @@
 h1 {
     color: blue;
-
 }
 .card{
     border-style: solid;
@@ -31,4 +30,33 @@ h1 {
 .card button:hover{
     background-color: burlywood;
     
+}
+body {
+    margin: 0;
+    padding: 15px;
+}
+
+.navbar {
+    background-color: hsla(325, 95%, 45%, 0.951);
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.navbar a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.navbar a:hover {
+    background-color: #00ADB5;
+    border-radius: 10px;
 }
